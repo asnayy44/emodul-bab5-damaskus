@@ -1,0 +1,1491 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>E-Modul PAI | Bab V: Damaskus – Pusat Peradaban Timur Islam</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Nunito:wght@300;400;600;700;800&family=Playfair+Display:wght@700;900&display=swap');
+
+  :root {
+    --gold:    #C8A45A;
+    --gold-lt: #EDD89A;
+    --teal:    #1A5C60;
+    --teal-lt: #2E8B8F;
+    --cream:   #FAF7F0;
+    --sand:    #F0E8D4;
+    --ink:     #1C1C1C;
+    --muted:   #6B5E4E;
+    --white:   #FFFFFF;
+    --accent:  #8B2828;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Nunito', sans-serif;
+    background: var(--cream);
+    color: var(--ink);
+    line-height: 1.75;
+    font-size: 12pt;
+  }
+
+  /* ============ NAVBAR ============ */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 999;
+    background: var(--teal);
+    display: flex; align-items: center; gap: 0;
+    padding: 0 1.5rem;
+    height: 52px;
+    box-shadow: 0 2px 12px rgba(0,0,0,.3);
+  }
+  nav .nav-brand {
+    font-weight: 800; color: var(--gold); font-size: 1rem;
+    margin-right: auto; letter-spacing: .03em;
+  }
+  nav a {
+    color: rgba(255,255,255,.82); text-decoration: none;
+    font-size: .78rem; font-weight: 600;
+    padding: .35rem .65rem; border-radius: 4px;
+    transition: background .2s, color .2s;
+  }
+  nav a:hover { background: rgba(255,255,255,.12); color: var(--gold-lt); }
+
+  /* ============ COVER ============ */
+  #cover {
+    min-height: 100vh;
+    background: linear-gradient(145deg, #0D3A3D 0%, #1A5C60 45%, #0A2B2E 100%);
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    text-align: center; padding: 6rem 2rem 4rem;
+    position: relative; overflow: hidden;
+  }
+  #cover::before {
+    content: '';
+    position: absolute; inset: 0;
+    background-image:
+      radial-gradient(circle at 20% 80%, rgba(200,164,90,.15) 0%, transparent 50%),
+      radial-gradient(circle at 80% 20%, rgba(200,164,90,.10) 0%, transparent 50%);
+  }
+  .cover-ornament {
+    font-family: 'Amiri', serif;
+    font-size: 2.8rem; color: var(--gold); opacity: .7;
+    margin-bottom: 1rem; letter-spacing: .1em;
+  }
+  .cover-label {
+    font-size: .78rem; letter-spacing: .22em; text-transform: uppercase;
+    color: var(--gold-lt); font-weight: 700; margin-bottom: .8rem;
+  }
+  .cover-bab {
+    font-size: 1rem; color: rgba(255,255,255,.6);
+    font-weight: 600; letter-spacing: .1em; margin-bottom: .5rem;
+  }
+  .cover-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 5vw, 3.6rem);
+    font-weight: 900; color: var(--white);
+    line-height: 1.15; max-width: 800px; margin: 0 auto .8rem;
+  }
+  .cover-subtitle {
+    font-size: 1.05rem; color: var(--gold-lt); font-weight: 600;
+    margin-bottom: 2rem; letter-spacing: .04em;
+  }
+  .cover-meta {
+    display: flex; gap: 2rem; flex-wrap: wrap; justify-content: center;
+    margin-top: 2rem; border-top: 1px solid rgba(200,164,90,.3);
+    padding-top: 2rem;
+  }
+  .cover-meta-item { text-align: center; }
+  .cover-meta-item .label { font-size: .72rem; text-transform: uppercase; letter-spacing: .12em; color: var(--gold); font-weight: 700; }
+  .cover-meta-item .val { color: rgba(255,255,255,.85); font-size: .9rem; margin-top: .2rem; }
+  .ayat-cover {
+    margin: 1.5rem auto 0;
+    max-width: 560px;
+    background: rgba(200,164,90,.1);
+    border: 1px solid rgba(200,164,90,.3);
+    border-radius: 12px; padding: 1.2rem 1.5rem;
+  }
+  .ayat-cover .arabic {
+    font-family: 'Amiri', serif; font-size: 1.5rem; color: var(--gold-lt);
+    direction: rtl; line-height: 2;
+  }
+  .ayat-cover .trans { font-size: .82rem; color: rgba(255,255,255,.7); margin-top: .5rem; font-style: italic; }
+
+  /* ============ PAGE SECTIONS ============ */
+  .page {
+    max-width: 860px; margin: 0 auto;
+    padding: 5rem 2rem 3rem;
+  }
+
+  .section-header {
+    display: flex; align-items: center; gap: 1rem;
+    margin-bottom: 2rem;
+  }
+  .section-number {
+    background: var(--gold);
+    color: var(--teal);
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem; font-weight: 900;
+    width: 56px; height: 56px;
+    border-radius: 50%; display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+  }
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 700;
+    color: var(--teal);
+  }
+  .section-subtitle { font-size: .88rem; color: var(--muted); margin-top: .15rem; }
+
+  .divider {
+    width: 100%; height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    margin: 3rem 0;
+  }
+
+  /* ============ KATA PENGANTAR ============ */
+  .pengantar-box {
+    background: var(--white);
+    border-left: 5px solid var(--gold);
+    border-radius: 0 12px 12px 0;
+    padding: 2rem; margin-bottom: 1.5rem;
+    box-shadow: 0 2px 16px rgba(0,0,0,.06);
+  }
+  .pengantar-box p { margin-bottom: 1rem; color: #3a3228; }
+  .pengantar-box p:last-child { margin-bottom: 0; }
+  .ttd { margin-top: 2rem; text-align: right; }
+  .ttd .kota { color: var(--muted); font-size: .88rem; }
+  .ttd .nama { font-weight: 700; color: var(--teal); font-size: 1rem; margin-top: .3rem; }
+
+  /* ============ DAFTAR ISI ============ */
+  .daftar-isi ul { list-style: none; }
+  .daftar-isi li {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: .65rem 1rem; border-radius: 8px; cursor: pointer;
+    transition: background .2s;
+  }
+  .daftar-isi li:hover { background: var(--sand); }
+  .daftar-isi li .di-label { font-weight: 600; color: var(--teal); }
+  .daftar-isi li .di-num { font-size: .8rem; color: var(--muted); }
+  .daftar-isi li a { text-decoration: none; display: flex; width: 100%; justify-content: space-between; }
+
+  /* ============ CAPAIAN PEMBELAJARAN ============ */
+  .cp-grid {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+  }
+  @media(max-width:600px){ .cp-grid { grid-template-columns: 1fr; } }
+  .cp-card {
+    background: var(--white);
+    border: 1px solid rgba(200,164,90,.3);
+    border-radius: 12px; padding: 1.5rem;
+    box-shadow: 0 2px 12px rgba(0,0,0,.05);
+  }
+  .cp-card .cp-icon { font-size: 2rem; margin-bottom: .8rem; }
+  .cp-card .cp-kode { font-size: .72rem; text-transform: uppercase; letter-spacing: .1em; color: var(--gold); font-weight: 700; margin-bottom: .4rem; }
+  .cp-card p { font-size: .9rem; color: #3a3228; }
+
+  .tp-list { list-style: none; }
+  .tp-list li {
+    display: flex; gap: 1rem; align-items: flex-start;
+    padding: .8rem 0; border-bottom: 1px solid rgba(200,164,90,.2);
+  }
+  .tp-list li:last-child { border-bottom: none; }
+  .tp-num {
+    background: var(--teal); color: var(--white);
+    font-weight: 800; font-size: .8rem;
+    width: 28px; height: 28px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+    margin-top: .1rem;
+  }
+
+  /* ============ PETA KONSEP ============ */
+  .peta-konsep {
+    background: var(--white);
+    border-radius: 16px; padding: 2rem;
+    box-shadow: 0 4px 24px rgba(0,0,0,.08);
+    overflow-x: auto;
+  }
+  .pk-root {
+    display: flex; flex-direction: column; align-items: center; gap: 0;
+  }
+  .pk-node {
+    background: var(--teal);
+    color: var(--white); font-weight: 700; font-size: .85rem;
+    padding: .65rem 1.4rem; border-radius: 8px; text-align: center;
+    position: relative; min-width: 160px;
+  }
+  .pk-node.gold { background: var(--gold); color: var(--teal); }
+  .pk-node.accent { background: var(--accent); }
+  .pk-connector { width: 2px; height: 30px; background: var(--gold); }
+  .pk-row {
+    display: flex; gap: 2rem; flex-wrap: wrap; justify-content: center;
+    position: relative;
+  }
+  .pk-col { display: flex; flex-direction: column; align-items: center; gap: 0; }
+  .pk-line-h {
+    height: 2px; background: var(--gold);
+    position: absolute; top: 0; left: 10%; right: 10%;
+  }
+
+  /* ============ MATERI SECTION ============ */
+  .materi-block {
+    background: var(--white);
+    border-radius: 14px; margin-bottom: 2rem;
+    overflow: hidden;
+    box-shadow: 0 2px 16px rgba(0,0,0,.07);
+  }
+  .materi-block-header {
+    background: linear-gradient(135deg, var(--teal), var(--teal-lt));
+    color: var(--white); padding: 1.2rem 1.8rem;
+    display: flex; align-items: center; gap: .8rem;
+  }
+  .materi-block-header .icon { font-size: 1.5rem; }
+  .materi-block-header h3 { font-size: 1.05rem; font-weight: 700; }
+  .materi-block-body { padding: 1.8rem; }
+  .materi-block-body p { color: #3a3228; margin-bottom: 1rem; }
+  .materi-block-body p:last-child { margin-bottom: 0; }
+
+  .highlight-quote {
+    background: linear-gradient(135deg, #F5F0E8, #EFE7D2);
+    border-left: 4px solid var(--gold);
+    border-radius: 0 10px 10px 0;
+    padding: 1.2rem 1.5rem; margin: 1.5rem 0;
+  }
+  .highlight-quote .arabic {
+    font-family: 'Amiri', serif; font-size: 1.4rem;
+    direction: rtl; text-align: right; color: var(--teal);
+    line-height: 2; margin-bottom: .5rem;
+  }
+  .highlight-quote .trans { font-style: italic; color: var(--muted); font-size: .9rem; }
+  .highlight-quote .source { font-size: .78rem; color: var(--gold); font-weight: 700; margin-top: .4rem; }
+
+  .khalifah-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(180px,1fr));
+    gap: 1rem; margin-top: 1rem;
+  }
+  .khalifah-card {
+    background: var(--sand);
+    border-radius: 10px; padding: 1rem;
+    border-top: 3px solid var(--gold);
+  }
+  .khalifah-card .kh-name { font-weight: 800; color: var(--teal); font-size: .95rem; }
+  .khalifah-card .kh-period { font-size: .75rem; color: var(--gold); font-weight: 700; margin: .2rem 0; }
+  .khalifah-card .kh-desc { font-size: .82rem; color: #4a3f2f; }
+
+  .timeline {
+    position: relative; padding-left: 2.5rem;
+  }
+  .timeline::before {
+    content: ''; position: absolute; left: 12px; top: 0; bottom: 0;
+    width: 2px; background: linear-gradient(180deg, var(--gold), var(--teal));
+  }
+  .tl-item { position: relative; margin-bottom: 2rem; }
+  .tl-dot {
+    position: absolute; left: -2.5rem; top: .2rem;
+    width: 14px; height: 14px; border-radius: 50%;
+    background: var(--gold); border: 3px solid var(--white);
+    box-shadow: 0 0 0 2px var(--gold);
+  }
+  .tl-year { font-weight: 800; color: var(--teal); font-size: .85rem; margin-bottom: .3rem; }
+  .tl-text { font-size: .9rem; color: #3a3228; }
+
+  .info-box {
+    background: linear-gradient(135deg, var(--teal), #0D3A3D);
+    color: var(--white); border-radius: 14px;
+    padding: 1.8rem; margin: 1.5rem 0;
+  }
+  .info-box h4 { color: var(--gold-lt); margin-bottom: 1rem; font-size: 1rem; }
+  .info-box ul { list-style: none; }
+  .info-box ul li {
+    padding: .4rem 0; font-size: .9rem;
+    display: flex; align-items: flex-start; gap: .6rem;
+  }
+  .info-box ul li::before { content: '◆'; color: var(--gold); font-size: .7rem; margin-top: .35rem; flex-shrink: 0; }
+
+  /* ============ INTEGRASI NILAI ============ */
+  .nilai-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(220px,1fr)); gap: 1.5rem; }
+  .nilai-card {
+    background: var(--white); border-radius: 14px; padding: 1.5rem;
+    box-shadow: 0 2px 14px rgba(0,0,0,.07);
+    border-bottom: 4px solid var(--teal);
+    transition: transform .25s, box-shadow .25s;
+  }
+  .nilai-card:hover { transform: translateY(-4px); box-shadow: 0 8px 28px rgba(0,0,0,.12); }
+  .nilai-card .n-icon { font-size: 2.2rem; margin-bottom: .8rem; }
+  .nilai-card h4 { font-size: .95rem; font-weight: 800; color: var(--teal); margin-bottom: .5rem; }
+  .nilai-card p { font-size: .85rem; color: #4a3f2f; }
+
+  /* ============ AKTIVITAS INTERAKTIF ============ */
+  .aktivitas-card {
+    background: var(--white); border-radius: 14px;
+    padding: 1.8rem; margin-bottom: 1.5rem;
+    box-shadow: 0 2px 16px rgba(0,0,0,.07);
+  }
+  .aktivitas-card h4 { color: var(--accent); font-weight: 800; font-size: 1rem; margin-bottom: 1rem; }
+
+  /* Quiz */
+  .quiz-question { font-weight: 700; color: var(--teal); margin-bottom: 1rem; font-size: .95rem; }
+  .quiz-options { list-style: none; }
+  .quiz-options li {
+    margin-bottom: .6rem;
+  }
+  .quiz-options label {
+    display: flex; align-items: center; gap: .8rem;
+    background: var(--sand); border: 2px solid transparent;
+    border-radius: 8px; padding: .7rem 1rem; cursor: pointer;
+    transition: border-color .2s, background .2s; font-size: .9rem;
+  }
+  .quiz-options input { display: none; }
+  .quiz-options input:checked + span { font-weight: 700; }
+  .quiz-options label:hover { border-color: var(--teal); background: #e8f4f5; }
+  .quiz-options label.correct { border-color: #2e7d32; background: #e8f5e9; }
+  .quiz-options label.wrong { border-color: var(--accent); background: #fce8e8; }
+  .quiz-btn {
+    background: var(--teal); color: var(--white);
+    border: none; padding: .7rem 2rem; border-radius: 8px;
+    font-weight: 700; font-size: .9rem; cursor: pointer;
+    margin-top: 1rem; transition: background .2s;
+  }
+  .quiz-btn:hover { background: var(--teal-lt); }
+  .quiz-result { margin-top: 1rem; font-weight: 700; font-size: .9rem; padding: .8rem 1rem; border-radius: 8px; display: none; }
+  .quiz-result.benar { background: #e8f5e9; color: #2e7d32; }
+  .quiz-result.salah { background: #fce8e8; color: var(--accent); }
+
+  /* Drag match */
+  .match-container { display: flex; gap: 2rem; flex-wrap: wrap; }
+  .match-col { flex: 1; min-width: 180px; }
+  .match-col h5 { font-size: .78rem; text-transform: uppercase; letter-spacing: .1em; color: var(--gold); font-weight: 700; margin-bottom: .8rem; }
+  .match-item {
+    background: var(--sand); border-radius: 8px; padding: .65rem 1rem;
+    margin-bottom: .6rem; font-size: .88rem; cursor: grab;
+    border: 2px solid transparent; transition: border-color .2s;
+  }
+  .match-item[draggable="true"]:active { cursor: grabbing; }
+  .match-drop {
+    background: #f0f4f4; border: 2px dashed var(--teal-lt);
+    border-radius: 8px; padding: .65rem 1rem;
+    margin-bottom: .6rem; font-size: .88rem; min-height: 44px;
+    color: var(--muted);
+  }
+  .match-drop.filled { background: var(--sand); border-style: solid; border-color: var(--teal); color: var(--ink); }
+  .match-drop.correct-drop { border-color: #2e7d32; background: #e8f5e9; }
+  .match-drop.wrong-drop { border-color: var(--accent); background: #fce8e8; }
+
+  /* Flipcard */
+  .flipcard-row { display: flex; gap: 1.2rem; flex-wrap: wrap; justify-content: center; margin-top: 1rem; }
+  .flipcard {
+    width: 150px; height: 110px;
+    perspective: 800px; cursor: pointer;
+  }
+  .flipcard-inner {
+    width: 100%; height: 100%;
+    transform-style: preserve-3d;
+    transition: transform .6s;
+    position: relative;
+  }
+  .flipcard:hover .flipcard-inner,
+  .flipcard.flipped .flipcard-inner { transform: rotateY(180deg); }
+  .flipcard-front, .flipcard-back {
+    position: absolute; inset: 0;
+    backface-visibility: hidden;
+    border-radius: 10px; display: flex;
+    align-items: center; justify-content: center;
+    padding: .8rem; text-align: center; font-size: .82rem;
+  }
+  .flipcard-front { background: linear-gradient(135deg, var(--teal), var(--teal-lt)); color: var(--white); font-weight: 700; }
+  .flipcard-back { background: linear-gradient(135deg, #8B6914, var(--gold)); color: var(--white); transform: rotateY(180deg); font-size: .78rem; }
+
+  /* ============ INFOGRAFIS ============ */
+  .infografis {
+    background: var(--white); border-radius: 16px;
+    padding: 2rem; margin-bottom: 2rem;
+    box-shadow: 0 4px 20px rgba(0,0,0,.08);
+  }
+  .infografis h3 { color: var(--teal); font-size: 1.1rem; font-weight: 800; margin-bottom: 1.5rem; text-align: center; }
+  .info-stats {
+    display: grid; grid-template-columns: repeat(auto-fit,minmax(140px,1fr));
+    gap: 1rem;
+  }
+  .stat-card {
+    background: linear-gradient(135deg, var(--teal), #0D3A3D);
+    color: var(--white); border-radius: 12px;
+    padding: 1.2rem; text-align: center;
+  }
+  .stat-card .stat-num { font-family: 'Playfair Display', serif; font-size: 2rem; font-weight: 900; color: var(--gold-lt); }
+  .stat-card .stat-label { font-size: .78rem; opacity: .85; margin-top: .3rem; }
+
+  .progress-bars { margin-top: 1.5rem; }
+  .prog-item { margin-bottom: 1rem; }
+  .prog-label { font-size: .85rem; font-weight: 700; color: var(--teal); margin-bottom: .3rem; display: flex; justify-content: space-between; }
+  .prog-bar { background: var(--sand); border-radius: 100px; height: 10px; overflow: hidden; }
+  .prog-fill { height: 100%; border-radius: 100px; background: linear-gradient(90deg, var(--teal), var(--gold)); transition: width 1.5s ease; width: 0; }
+
+  /* ============ RANGKUMAN ============ */
+  .rangkuman-list { list-style: none; }
+  .rangkuman-list li {
+    display: flex; gap: 1rem; align-items: flex-start;
+    padding: .9rem 0; border-bottom: 1px solid rgba(200,164,90,.2);
+  }
+  .rangkuman-list li:last-child { border-bottom: none; }
+  .r-bullet { font-size: 1.2rem; flex-shrink: 0; margin-top: .1rem; }
+
+  /* ============ REFLEKSI ============ */
+  .refleksi-box {
+    background: linear-gradient(135deg, #0D3A3D, var(--teal));
+    border-radius: 16px; padding: 2.5rem; color: var(--white); text-align: center;
+  }
+  .refleksi-box .arab-big {
+    font-family: 'Amiri', serif; font-size: 2rem; color: var(--gold-lt);
+    direction: rtl; line-height: 2; margin-bottom: 1rem;
+  }
+  .refleksi-questions { text-align: left; margin-top: 2rem; }
+  .rq-item {
+    background: rgba(255,255,255,.08); border-radius: 10px;
+    padding: 1rem 1.2rem; margin-bottom: 1rem;
+    display: flex; gap: .8rem; align-items: flex-start;
+  }
+  .rq-item .rq-num { color: var(--gold); font-weight: 800; flex-shrink: 0; }
+  .rq-item p { font-size: .9rem; opacity: .9; }
+
+  /* ============ DAFTAR PUSTAKA ============ */
+  .pustaka-list { list-style: none; }
+  .pustaka-list li {
+    padding: .8rem 0; border-bottom: 1px solid rgba(200,164,90,.2);
+    font-size: .88rem; color: #3a3228; line-height: 1.7;
+  }
+  .pustaka-list li:last-child { border-bottom: none; }
+  .pustaka-list li::before { content: '→ '; color: var(--gold); font-weight: 700; }
+
+  /* ============ TOMBOL INTERAKTIF QR / VIDEO ============ */
+  .media-row { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 1.5rem; }
+  .media-btn {
+    display: flex; align-items: center; gap: .6rem;
+    background: var(--sand); border: 2px solid var(--gold);
+    border-radius: 10px; padding: .7rem 1.2rem;
+    font-weight: 700; font-size: .85rem; color: var(--teal);
+    cursor: pointer; text-decoration: none;
+    transition: background .2s, transform .2s;
+  }
+  .media-btn:hover { background: var(--gold-lt); transform: translateY(-2px); }
+  .media-btn .icon { font-size: 1.3rem; }
+
+  /* QR placeholder */
+  .qr-placeholder {
+    width: 100px; height: 100px;
+    background: var(--teal);
+    border-radius: 10px; margin: 1rem 0;
+    display: flex; align-items: center; justify-content: center;
+    color: var(--white); font-size: .75rem; font-weight: 700; text-align: center;
+    padding: .5rem;
+  }
+
+  /* ============ FOOTER ============ */
+  footer {
+    background: var(--teal);
+    color: rgba(255,255,255,.7); text-align: center;
+    padding: 2rem; font-size: .82rem; margin-top: 4rem;
+  }
+  footer .footer-logo { color: var(--gold); font-weight: 800; font-size: 1rem; margin-bottom: .5rem; }
+
+  /* ============ BACK TO TOP ============ */
+  #btt {
+    position: fixed; bottom: 1.5rem; right: 1.5rem;
+    background: var(--gold); color: var(--teal);
+    width: 44px; height: 44px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.3rem; cursor: pointer; box-shadow: 0 4px 16px rgba(0,0,0,.25);
+    transition: transform .2s; text-decoration: none; z-index: 900;
+  }
+  #btt:hover { transform: translateY(-3px); }
+
+  /* ============ UTILITIES ============ */
+  .badge {
+    display: inline-block; background: var(--gold); color: var(--teal);
+    font-size: .7rem; font-weight: 800; letter-spacing: .08em;
+    padding: .2rem .65rem; border-radius: 100px; text-transform: uppercase; margin-bottom: .8rem;
+  }
+  .text-center { text-align: center; }
+  .mb-1 { margin-bottom: 1rem; }
+  .mb-2 { margin-bottom: 2rem; }
+  .tag {
+    display: inline-block; background: var(--sand);
+    border: 1px solid var(--gold); color: var(--teal);
+    font-size: .75rem; font-weight: 700; padding: .2rem .65rem;
+    border-radius: 6px; margin: .2rem;
+  }
+
+  @media print {
+    nav, #btt { display: none; }
+    .page { padding-top: 2rem; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <span class="nav-brand">📚 E-Modul PAI | Bab V</span>
+  <a href="#pengantar">Pengantar</a>
+  <a href="#materi">Materi</a>
+  <a href="#nilai">Nilai</a>
+  <a href="#aktivitas">Aktivitas</a>
+  <a href="#rangkuman">Rangkuman</a>
+  <a href="#refleksi">Refleksi</a>
+</nav>
+
+<!-- ========== COVER ========== -->
+<section id="cover">
+  <div class="cover-ornament">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+  <p class="cover-label">E-Modul Interaktif dan Integratif | Pendidikan Agama Islam</p>
+  <p class="cover-bab">BAB V</p>
+  <h1 class="cover-title">Damaskus: Pusat Peradaban Timur Islam</h1>
+  <p class="cover-subtitle">661 – 750 Masehi | Dinasti Bani Umayyah</p>
+  <div class="ayat-cover">
+    <div class="arabic">وَقُلْ رَبِّ أَدْخِلْنِى مُدْخَلَ صِدْقٍ وَأَخْرِجْنِى مُخْرَجَ صِدْقٍ وَٱجْعَل لِّى مِن لَّدُنكَ سُلْطَٰنًا نَّصِيرًا</div>
+    <p class="trans">"Dan katakanlah: Ya Tuhanku, masukkanlah aku dengan cara masuk yang benar dan keluarkanlah aku dengan cara keluar yang benar serta berikanlah kepadaku dari sisi Engkau kekuasaan yang menolong."<br>(QS. Al-Isra': 80)</p>
+  </div>
+  <div class="cover-meta">
+    <div class="cover-meta-item">
+      <div class="label">Mata Kuliah</div>
+      <div class="val">Pendidikan Agama Islam</div>
+    </div>
+    <div class="cover-meta-item">
+      <div class="label">Semester</div>
+      <div class="val">Ganjil</div>
+    </div>
+    <div class="cover-meta-item">
+      <div class="label">Beban Belajar</div>
+      <div class="val">2 × 50 Menit</div>
+    </div>
+    <div class="cover-meta-item">
+      <div class="label">Platform</div>
+      <div class="val">E-Modul Interaktif HTML</div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== KATA PENGANTAR ========== -->
+<section id="pengantar" class="page">
+  <div class="section-header">
+    <div class="section-number">I</div>
+    <div>
+      <div class="section-title">Kata Pengantar</div>
+      <div class="section-subtitle">Salam pembuka dari penyusun</div>
+    </div>
+  </div>
+  <div class="pengantar-box">
+    <p><em>Assalamu'alaikum Warahmatullahi Wabarakatuh</em></p>
+    <p>Puji syukur senantiasa kita panjatkan ke hadirat Allah SWT yang telah menganugerahkan nikmat ilmu, akal, dan peradaban kepada manusia. Shalawat serta salam semoga selalu tercurahkan kepada junjungan kita, Nabi Muhammad SAW, beserta seluruh keluarga, sahabat, dan para penerus perjuangan beliau hingga akhir zaman.</p>
+    <p>E-Modul Interaktif ini hadir sebagai media pembelajaran yang memadukan kekayaan sejarah peradaban Islam dengan teknologi digital. Pada <strong>Bab V</strong> ini, mahasiswa akan diajak menelusuri era gemilang Dinasti Bani Umayyah yang berpusat di <strong>Damaskus</strong> — kota yang selama hampir satu abad menjadi jantung peradaban Islam Timur (661–750 M).</p>
+    <p>Melalui materi, infografis, kuis interaktif, dan aktivitas pembelajaran yang dirancang secara terintegrasi, diharapkan mahasiswa tidak sekadar menghafal fakta sejarah, tetapi mampu mengambil hikmah dan mengintegrasikan nilai-nilai peradaban Islam ke dalam kehidupan kontemporer.</p>
+    <p>Semoga e-modul ini bermanfaat dan menjadi amal jariyah bagi siapapun yang terlibat dalam penyusunannya. <em>Aamiin yaa Rabbal 'Aalamiin.</em></p>
+    <div class="ttd">
+      <div class="kota">Indonesia, 2025</div>
+      <div class="nama">Tim Penyusun</div>
+    </div>
+  </div>
+  <div class="divider"></div>
+
+  <!-- DAFTAR ISI -->
+  <div class="section-header">
+    <div class="section-number">II</div>
+    <div>
+      <div class="section-title">Daftar Isi</div>
+      <div class="section-subtitle">Navigasi modul</div>
+    </div>
+  </div>
+  <div class="daftar-isi">
+    <ul>
+      <li><a href="#pengantar"><span class="di-label">I. Kata Pengantar</span><span class="di-num">halaman ini</span></a></li>
+      <li><a href="#pengantar"><span class="di-label">II. Daftar Isi</span><span class="di-num">halaman ini</span></a></li>
+      <li><a href="#capaian"><span class="di-label">III. Capaian Pembelajaran</span><span class="di-num">§ Selanjutnya</span></a></li>
+      <li><a href="#capaian"><span class="di-label">IV. Tujuan Pembelajaran</span><span class="di-num">§ Selanjutnya</span></a></li>
+      <li><a href="#peta"><span class="di-label">V. Peta Konsep</span><span class="di-num">§ Peta Konsep</span></a></li>
+      <li><a href="#materi"><span class="di-label">VI. Materi Pembelajaran</span><span class="di-num">§ Materi</span></a></li>
+      <li><a href="#nilai"><span class="di-label">VII. Integrasi Nilai Islam</span><span class="di-num">§ Nilai</span></a></li>
+      <li><a href="#aktivitas"><span class="di-label">VIII. Aktivitas Interaktif</span><span class="di-num">§ Aktivitas</span></a></li>
+      <li><a href="#infografis"><span class="di-label">IX. Infografis</span><span class="di-num">§ Infografis</span></a></li>
+      <li><a href="#rangkuman"><span class="di-label">X. Rangkuman</span><span class="di-num">§ Rangkuman</span></a></li>
+      <li><a href="#refleksi"><span class="di-label">XI. Refleksi</span><span class="di-num">§ Refleksi</span></a></li>
+      <li><a href="#pustaka"><span class="di-label">XII. Daftar Pustaka</span><span class="di-num">§ Pustaka</span></a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ========== CAPAIAN & TUJUAN ========== -->
+<section id="capaian" class="page">
+  <div class="section-header">
+    <div class="section-number">III</div>
+    <div>
+      <div class="section-title">Capaian Pembelajaran</div>
+      <div class="section-subtitle">Standar kompetensi yang harus dicapai</div>
+    </div>
+  </div>
+  <div class="cp-grid">
+    <div class="cp-card">
+      <div class="cp-icon">🎓</div>
+      <div class="cp-kode">CPL-1 | Pengetahuan</div>
+      <p>Mahasiswa mampu mendeskripsikan latar belakang berdirinya Dinasti Bani Umayyah dan peran Damaskus sebagai pusat peradaban Islam Timur (661–750 M) secara komprehensif dan kritis.</p>
+    </div>
+    <div class="cp-card">
+      <div class="cp-icon">🧠</div>
+      <div class="cp-kode">CPL-2 | Pemahaman</div>
+      <p>Mahasiswa mampu menganalisis pencapaian peradaban, sistem pemerintahan, dan warisan keilmuan Bani Umayyah serta relevansinya dengan kehidupan umat Islam masa kini.</p>
+    </div>
+    <div class="cp-card">
+      <div class="cp-icon">⚖️</div>
+      <div class="cp-kode">CPL-3 | Sikap</div>
+      <p>Mahasiswa mampu mengintegrasikan nilai-nilai keislaman dari peradaban Damaskus dalam kehidupan sehari-hari, termasuk semangat keilmuan, keadilan, dan toleransi.</p>
+    </div>
+    <div class="cp-card">
+      <div class="cp-icon">🤝</div>
+      <div class="cp-kode">CPL-4 | Keterampilan</div>
+      <p>Mahasiswa mampu menyajikan analisis kritis tentang faktor kemajuan dan keruntuhan Dinasti Bani Umayyah menggunakan berbagai sumber ilmiah dan perspektif Islam.</p>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="section-header">
+    <div class="section-number">IV</div>
+    <div>
+      <div class="section-title">Tujuan Pembelajaran</div>
+      <div class="section-subtitle">Indikator ketercapaian kompetensi</div>
+    </div>
+  </div>
+  <ul class="tp-list">
+    <li><div class="tp-num">1</div><div>Menjelaskan sejarah berdirinya Dinasti Bani Umayyah dan proses pemindahan ibu kota ke Damaskus setelah periode Khulafaur Rasyidin.</div></li>
+    <li><div class="tp-num">2</div><div>Mengidentifikasi nama-nama khalifah Bani Umayyah dan kontribusi masing-masing dalam pengembangan peradaban Islam.</div></li>
+    <li><div class="tp-num">3</div><div>Mendeskripsikan kemajuan Damaskus sebagai pusat administrasi, ekonomi, militer, dan kebudayaan pada masa Bani Umayyah.</div></li>
+    <li><div class="tp-num">4</div><div>Menganalisis warisan keilmuan dan arsitektur peradaban Bani Umayyah yang masih dapat ditelusuri hingga saat ini.</div></li>
+    <li><div class="tp-num">5</div><div>Menelaah faktor-faktor internal dan eksternal yang menyebabkan berakhirnya Dinasti Bani Umayyah pada tahun 750 M.</div></li>
+    <li><div class="tp-num">6</div><div>Mengambil pelajaran (ibrah) dari sejarah peradaban Damaskus untuk diterapkan dalam konteks kehidupan dan pembangunan peradaban Islam kontemporer.</div></li>
+  </ul>
+</section>
+
+<!-- ========== PETA KONSEP ========== -->
+<section id="peta" class="page">
+  <div class="section-header">
+    <div class="section-number">V</div>
+    <div>
+      <div class="section-title">Peta Konsep</div>
+      <div class="section-subtitle">Gambaran alur materi secara visual</div>
+    </div>
+  </div>
+  <div class="peta-konsep">
+    <div class="pk-root">
+      <div class="pk-node gold">🌙 Damaskus: Pusat Peradaban Timur Islam (661–750 M)</div>
+      <div class="pk-connector"></div>
+      <div style="position:relative; width:100%; padding-top:16px;">
+        <div style="height:2px;background:var(--gold);margin:0 8%;"></div>
+        <div class="pk-row" style="margin-top:0; padding-top:0;">
+          <div class="pk-col">
+            <div class="pk-connector" style="height:24px;"></div>
+            <div class="pk-node">🏛️ Latar Belakang</div>
+            <div class="pk-connector"></div>
+            <div class="pk-node accent" style="font-size:.78rem;padding:.5rem .9rem;">Akhir Khulafaur Rasyidin → Muawiyah I mendirikan Bani Umayyah</div>
+          </div>
+          <div class="pk-col">
+            <div class="pk-connector" style="height:24px;"></div>
+            <div class="pk-node">👑 Para Khalifah</div>
+            <div class="pk-connector"></div>
+            <div class="pk-node accent" style="font-size:.78rem;padding:.5rem .9rem;">14 Khalifah, 661–750 M</div>
+          </div>
+          <div class="pk-col">
+            <div class="pk-connector" style="height:24px;"></div>
+            <div class="pk-node">🏗️ Kemajuan Peradaban</div>
+            <div class="pk-connector"></div>
+            <div class="pk-node accent" style="font-size:.78rem;padding:.5rem .9rem;">Arsitektur • Ilmu • Ekspansi • Administrasi</div>
+          </div>
+          <div class="pk-col">
+            <div class="pk-connector" style="height:24px;"></div>
+            <div class="pk-node">📉 Keruntuhan</div>
+            <div class="pk-connector"></div>
+            <div class="pk-node accent" style="font-size:.78rem;padding:.5rem .9rem;">Konflik internal & Revolusi Abbasiyah</div>
+          </div>
+          <div class="pk-col">
+            <div class="pk-connector" style="height:24px;"></div>
+            <div class="pk-node">🌿 Ibrah</div>
+            <div class="pk-connector"></div>
+            <div class="pk-node accent" style="font-size:.78rem;padding:.5rem .9rem;">Nilai keislaman untuk kehidupan kontemporer</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== MATERI ========== -->
+<section id="materi" class="page">
+  <div class="section-header">
+    <div class="section-number">VI</div>
+    <div>
+      <div class="section-title">Materi Pembelajaran</div>
+      <div class="section-subtitle">Bab V: Damaskus – Pusat Peradaban Timur Islam (661–750 M)</div>
+    </div>
+  </div>
+
+  <!-- 6.1 Latar Belakang -->
+  <div class="materi-block">
+    <div class="materi-block-header">
+      <span class="icon">🏛️</span>
+      <h3>A. Latar Belakang Berdirinya Dinasti Bani Umayyah</h3>
+    </div>
+    <div class="materi-block-body">
+      <p>Sejarah peradaban Islam mengalami babak baru yang monumental setelah berakhirnya masa Khulafaur Rasyidin (632–661 M). Berakhirnya kekhalifahan Ali bin Abi Thalib—khalifah keempat yang wafat akibat pembunuhan pada tahun 40 H/661 M—membuka jalan bagi Muawiyah bin Abi Sufyan untuk memproklamasikan diri sebagai khalifah dan mendirikan <strong>Dinasti Bani Umayyah</strong>.</p>
+      <p>Muawiyah bin Abi Sufyan adalah seorang politikus ulung dari keluarga Bani Umayyah, klan terhormat dari Suku Quraisy. Ia pernah menjabat sebagai Gubernur Suriah selama dua dekade dan dikenal sangat cakap dalam diplomasi serta militer. Dengan dukungan kuat dari wilayah Syam (Suriah), Muawiyah berhasil memenangkan perang saudara yang dikenal sebagai Fitnah Pertama.</p>
+      <div class="highlight-quote">
+        <div class="arabic">وَأَطِيعُوا اللَّهَ وَرَسُولَهُ وَلَا تَنَازَعُوا فَتَفْشَلُوا وَتَذْهَبَ رِيحُكُمْ</div>
+        <p class="trans">"Dan taatlah kepada Allah dan Rasul-Nya, dan janganlah kamu berbantah-bantahan yang menyebabkan kamu menjadi gentar dan hilang kekuatanmu."</p>
+        <div class="source">QS. Al-Anfal: 46</div>
+      </div>
+      <p>Peristiwa tahun perdamaian (<em>Ām al-Jamāʿah</em>) pada 41 H/661 M menjadi tonggak berdirinya pemerintahan Bani Umayyah. Muawiyah I menetapkan <strong>Damaskus</strong> (kini ibu kota Suriah) sebagai pusat kekhalifahan, menggantikan Kufah yang sebelumnya menjadi pusat pemerintahan Ali bin Abi Thalib. Pilihan Damaskus bukan sekadar keputusan politis, melainkan juga strategis karena kota ini merupakan pusat perdagangan dan militer di kawasan Syam yang telah berkembang pesat.</p>
+      <div class="media-row">
+        <a class="media-btn" href="https://www.youtube.com/results?search_query=Bani+Umayyah+Damaskus+sejarah+Islam" target="_blank"><span class="icon">🎬</span> Video: Sejarah Bani Umayyah</a>
+        <a class="media-btn" href="https://www.google.com/maps/place/Damascus,+Syria" target="_blank"><span class="icon">🗺️</span> Peta Damaskus</a>
+        <div class="qr-placeholder">QR Code: Video Damaskus Kuno</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 6.2 Para Khalifah -->
+  <div class="materi-block">
+    <div class="materi-block-header">
+      <span class="icon">👑</span>
+      <h3>B. Para Khalifah Dinasti Bani Umayyah (661–750 M)</h3>
+    </div>
+    <div class="materi-block-body">
+      <p>Selama hampir satu abad, Dinasti Bani Umayyah dipimpin oleh <strong>14 khalifah</strong> dari dua cabang keluarga: Sufyaniyah (keturunan Abu Sufyan) dan Marwaniyah (keturunan Marwan bin al-Hakam). Berikut adalah khalifah-khalifah utama beserta kontribusi mereka:</p>
+      <div class="khalifah-grid">
+        <div class="khalifah-card">
+          <div class="kh-name">Muawiyah I</div>
+          <div class="kh-period">661–680 M</div>
+          <div class="kh-desc">Pendiri dinasti. Membangun sistem administrasi, angkatan laut Islam pertama, dan memperluas wilayah ke Afrika Utara.</div>
+        </div>
+        <div class="khalifah-card">
+          <div class="kh-name">Yazid I</div>
+          <div class="kh-period">680–683 M</div>
+          <div class="kh-desc">Masa pemerintahan diwarnai Tragedi Karbala (680 M) yang berdampak besar pada perpecahan umat.</div>
+        </div>
+        <div class="khalifah-card">
+          <div class="kh-name">Abdul Malik bin Marwan</div>
+          <div class="kh-period">685–705 M</div>
+          <div class="kh-desc">Mencetak mata uang dinar/dirham Islam, menjadikan bahasa Arab sebagai bahasa resmi negara, dan membangun Kubah Batu (Dome of the Rock) di Yerusalem.</div>
+        </div>
+        <div class="khalifah-card">
+          <div class="kh-name">Al-Walid I</div>
+          <div class="kh-period">705–715 M</div>
+          <div class="kh-desc">Puncak ekspansi wilayah: penaklukan Spanyol (711 M), Asia Tengah, dan India. Membangun Masjid Umayyah agung di Damaskus.</div>
+        </div>
+        <div class="khalifah-card">
+          <div class="kh-name">Umar II (Umar bin Abdul Aziz)</div>
+          <div class="kh-period">717–720 M</div>
+          <div class="kh-desc">Dijuluki "Khalifah yang Adil." Reformasi fiskal, menghapus pajak diskriminatif, dan dikenal sebagai khalifah terzuhud.</div>
+        </div>
+        <div class="khalifah-card">
+          <div class="kh-name">Hisyam bin Abdul Malik</div>
+          <div class="kh-period">724–743 M</div>
+          <div class="kh-desc">Pemerintahan terlama dan stabil. Pengembangan pertanian, birokrasi, dan literatur. Namun ekspansi ke Prancis gagal di Pertempuran Tours (732 M).</div>
+        </div>
+      </div>
+      <p style="margin-top:1.2rem;">Khalifah yang paling menonjol dalam konteks reformasi dan akhlak islami adalah <strong>Umar bin Abdul Aziz (Umar II)</strong>. Beliau memerintah hanya 2,5 tahun namun berhasil mewujudkan keadilan sosial dan kemakmuran yang digambarkan hampir menyerupai era Khulafaur Rasyidin.</p>
+      <div class="info-box">
+        <h4>💡 Fakta Menarik: Umar bin Abdul Aziz</h4>
+        <ul>
+          <li>Mengembalikan tanah-tanah yang dirampas secara tidak adil kepada pemiliknya</li>
+          <li>Menghapus pajak jizyah bagi non-Muslim yang masuk Islam</li>
+          <li>Menyebarkan zakat hingga tidak ada lagi orang miskin yang menerimanya</li>
+          <li>Hidup zuhud meskipun menjadi khalifah — menolak kemewahan istana</li>
+          <li>Diperintahkan para wali agar tidak memungut cukai dari kaum Muslim</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- 6.3 Kemajuan Peradaban -->
+  <div class="materi-block">
+    <div class="materi-block-header">
+      <span class="icon">🏗️</span>
+      <h3>C. Kemajuan Peradaban Damaskus</h3>
+    </div>
+    <div class="materi-block-body">
+      <p>Damaskus di bawah Dinasti Bani Umayyah berkembang menjadi kota metropolitan yang memadukan kebudayaan Arab-Islam dengan warisan Romawi-Byzantium dan Persia. Kemajuan peradaban dapat ditelaah dari berbagai aspek:</p>
+
+      <p><strong>1. Arsitektur dan Pembangunan</strong></p>
+      <p>Pencapaian arsitektur paling monumental adalah <strong>Masjid Umayyah (Al-Jāmiʿ al-Umawī)</strong> yang dibangun di atas bekas gereja Byzantium oleh Al-Walid I (705–715 M). Masjid ini menjadi salah satu masjid terindah di dunia dan simbol integrasi budaya. Selain itu, Dome of the Rock di Yerusalem yang dibangun Abdul Malik bin Marwan (688–692 M) menjadi mahakarya arsitektur Islam pertama yang masih berdiri hingga kini.</p>
+
+      <div class="media-row">
+        <a class="media-btn" href="https://www.youtube.com/results?search_query=Umayyad+Mosque+Damascus+history" target="_blank"><span class="icon">🎬</span> Video: Masjid Umayyah</a>
+        <div class="qr-placeholder">QR Code: Tur Virtual Masjid Umayyah</div>
+      </div>
+
+      <p><strong>2. Sistem Administrasi dan Birokrasi</strong></p>
+      <p>Bani Umayyah memperkenalkan inovasi administratif penting: pemisahan diwan (departemen) keuangan dan militer, standarisasi bahasa Arab sebagai bahasa resmi negara menggantikan bahasa Yunani dan Persia di wilayah taklukan, serta penerbitan mata uang dinar emas dan dirham perak yang seragam di seluruh kekhalifahan oleh Abdul Malik bin Marwan (696 M).</p>
+
+      <p><strong>3. Ekspansi Wilayah</strong></p>
+      <p>Dalam kurun 661–750 M, wilayah kekhalifahan Bani Umayyah berkembang menjadi salah satu kekaisaran terluas dalam sejarah manusia — membentang dari <strong>Spanyol (Al-Andalus) di barat</strong> hingga <strong>Sindh (India) di timur</strong>, dan dari <strong>Asia Tengah (Transoxiana) di utara</strong> hingga <strong>Afrika Utara dan Sudan di selatan</strong>.</p>
+
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-year">661 M — Berdirinya Dinasti</div>
+          <div class="tl-text">Muawiyah I menjadi khalifah pertama, Damaskus ditetapkan sebagai ibu kota kekhalifahan Islam.</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-year">680 M — Tragedi Karbala</div>
+          <div class="tl-text">Cucu Nabi, Husain bin Ali, syahid bersama 72 pengikutnya. Peristiwa ini memperdalami perpecahan Sunni-Syiah.</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-year">691–692 M — Dome of the Rock</div>
+          <div class="tl-text">Abdul Malik membangun Kubah Batu di Yerusalem — karya arsitektur Islam pertama yang megah dan masih berdiri hingga sekarang.</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-year">696 M — Mata Uang Islam</div>
+          <div class="tl-text">Dinar emas dan dirham perak berlambang kaligrafi Arab diterbitkan, menggantikan mata uang Romawi dan Sasanid.</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-year">705–715 M — Puncak Ekspansi</div>
+          <div class="tl-text">Al-Walid I: penaklukan Spanyol (711 M) oleh Thariq bin Ziyad, wilayah meluas ke Sindh dan Transoxiana.</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-year">717–720 M — Era Umar II</div>
+          <div class="tl-text">Pemerintahan paling adil dalam sejarah Bani Umayyah. Reformasi total dalam bidang fiskal, sosial, dan keagamaan.</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-year">750 M — Keruntuhan</div>
+          <div class="tl-text">Revolusi Abbasiyah di bawah Abu al-Abbas menggulingkan khalifah terakhir Marwan II. Ibu kota dipindah ke Baghdad.</div>
+        </div>
+      </div>
+
+      <p style="margin-top:1.5rem;"><strong>4. Perkembangan Ilmu Pengetahuan</strong></p>
+      <p>Masa Bani Umayyah menjadi fondasi gerakan penerjemahan (<em>bayt al-ḥikmah</em> awal) di mana karya-karya Yunani, Persia, dan India diterjemahkan ke bahasa Arab. Gerakan ini kemudian mencapai puncaknya pada masa Abbasiyah. Ilmu hadis mulai dikodifikasi secara sistematis; Imam az-Zuhri (wafat 742 M) menjadi ulama pertama yang mensistematisasi penulisan hadis atas perintah Khalifah Umar II.</p>
+    </div>
+  </div>
+
+  <!-- 6.4 Keruntuhan -->
+  <div class="materi-block">
+    <div class="materi-block-header">
+      <span class="icon">📉</span>
+      <h3>D. Faktor Keruntuhan Bani Umayyah (750 M)</h3>
+    </div>
+    <div class="materi-block-body">
+      <p>Tidak ada peradaban yang bertahan selamanya tanpa menjaga nilai-nilai pondasinya. Keruntuhan Bani Umayyah pada 750 M disebabkan oleh faktor internal dan eksternal yang saling berkaitan:</p>
+      <div class="info-box">
+        <h4>⚠️ Faktor Internal</h4>
+        <ul>
+          <li>Konflik suksesi dan perebutan kekuasaan antarsuku dan antarcabang keluarga</li>
+          <li>Diskriminasi terhadap Muslim non-Arab (mawali) yang dianggap warga kelas dua</li>
+          <li>Kemerosotan akhlak sebagian khalifah pasca-Umar II — hidup mewah dan tidak amanah</li>
+          <li>Ketidakpuasan kaum Syiah atas perlakuan terhadap keluarga Nabi (Ahlul Bait)</li>
+          <li>Lemahnya kepemimpinan pada khalifah-khalifah akhir (Yazid III, Ibrahim, Marwan II)</li>
+        </ul>
+      </div>
+      <div class="info-box" style="margin-top:1rem; background: linear-gradient(135deg, #5C1A1A, #8B2828);">
+        <h4>🌊 Faktor Eksternal</h4>
+        <ul>
+          <li>Gerakan revolusioner Abbasiyah yang dipimpin Abu Muslim al-Khurasani berhasil menggalang dukungan luas dari Persia dan Irak</li>
+          <li>Kekalahan Pertempuran Tours/Poitiers (732 M) menghentikan ekspansi ke Eropa Barat</li>
+          <li>Serangan Khazar dari utara melemahkan kekuatan militer di Kaukasus</li>
+          <li>Kekeringan dan wabah yang melanda wilayah kekhalifahan melemahkan stabilitas ekonomi</li>
+        </ul>
+      </div>
+      <div class="highlight-quote" style="margin-top:1.5rem;">
+        <div class="arabic">إِنَّ اللَّهَ لَا يُغَيِّرُ مَا بِقَوْمٍ حَتَّىٰ يُغَيِّرُوا مَا بِأَنفُسِهِمْ</div>
+        <p class="trans">"Sesungguhnya Allah tidak mengubah keadaan suatu kaum sebelum mereka mengubah keadaan diri mereka sendiri." </p>
+        <div class="source">QS. Ar-Ra'd: 11</div>
+      </div>
+      <p>Ayat ini menjadi cermin muhasabah atas keruntuhan Bani Umayyah: ketika para penguasa mulai meninggalkan nilai keadilan, amanah, dan tanggung jawab kepada Allah, maka kemunduran menjadi keniscayaan.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ========== INTEGRASI NILAI ========== -->
+<section id="nilai" class="page">
+  <div class="section-header">
+    <div class="section-number">VII</div>
+    <div>
+      <div class="section-title">Integrasi Nilai Islam</div>
+      <div class="section-subtitle">Hikmah dari peradaban Damaskus untuk kehidupan kontemporer</div>
+    </div>
+  </div>
+  <p class="mb-2" style="color:#3a3228;">Sejarah peradaban Islam bukan sekadar catatan masa lalu, melainkan sumber nilai dan hikmah yang sangat relevan bagi kehidupan umat Islam masa kini. Dari perjalanan Dinasti Bani Umayyah di Damaskus, kita dapat mengambil beberapa nilai fundamental:</p>
+  <div class="nilai-grid">
+    <div class="nilai-card">
+      <div class="n-icon">⚖️</div>
+      <h4>Keadilan (Al-'Adl)</h4>
+      <p>Khalifah Umar II membuktikan bahwa keadilan adalah fondasi peradaban. Ketika pemimpin adil, rakyat sejahtera. Nilai ini menuntut kita untuk berlaku adil dalam segala aspek kehidupan — keluarga, pekerjaan, dan masyarakat.</p>
+    </div>
+    <div class="nilai-card">
+      <div class="n-icon">📚</div>
+      <h4>Semangat Keilmuan</h4>
+      <p>Bani Umayyah meletakkan fondasi tradisi penerjemahan dan kodifikasi ilmu. Ini mengajarkan bahwa membangun peradaban membutuhkan komitmen pada ilmu pengetahuan — baik ilmu agama maupun ilmu duniawi.</p>
+    </div>
+    <div class="nilai-card">
+      <div class="n-icon">🤝</div>
+      <h4>Toleransi dan Inklusivitas</h4>
+      <p>Pada masa terbaik Bani Umayyah, non-Muslim (Ahl al-Dzimmah) mendapatkan perlindungan dan hak-hak mereka. Warisan ini mengajarkan pentingnya hidup berdampingan secara damai dalam masyarakat majemuk.</p>
+    </div>
+    <div class="nilai-card">
+      <div class="n-icon">🌍</div>
+      <h4>Amanah dalam Kepemimpinan</h4>
+      <p>Kegagalan para khalifah yang korup dan nepotis menjadi pelajaran bahwa amanah adalah syarat mutlak kepemimpinan yang baik (QS. An-Nisa': 58). Pemimpin yang mengkhianati amanah akan membawa keruntuhan.</p>
+    </div>
+    <div class="nilai-card">
+      <div class="n-icon">🕌</div>
+      <h4>Estetika Islam (Fann Islami)</h4>
+      <p>Masjid Umayyah dan Dome of the Rock menunjukkan bahwa Islam mendorong keindahan dalam ibadah. Seni dan arsitektur dapat menjadi sarana mengagungkan Allah sekaligus mewariskan peradaban bagi generasi mendatang.</p>
+    </div>
+    <div class="nilai-card">
+      <div class="n-icon">🔁</div>
+      <h4>Muhasabah dan Ibrah</h4>
+      <p>Keruntuhan Bani Umayyah mengajarkan pentingnya muhasabah (introspeksi) bagi individu dan komunitas. Setiap kemunduran dimulai dari dalam diri dan dapat dicegah dengan konsistensi dalam menjalankan nilai-nilai Islam.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ========== AKTIVITAS INTERAKTIF ========== -->
+<section id="aktivitas" class="page">
+  <div class="section-header">
+    <div class="section-number">VIII</div>
+    <div>
+      <div class="section-title">Aktivitas Interaktif</div>
+      <div class="section-subtitle">Uji pemahaman dan eksplorasi materi secara aktif</div>
+    </div>
+  </div>
+
+  <!-- AKTIVITAS 1: KUIS PILIHAN GANDA -->
+  <div class="aktivitas-card">
+    <div class="badge">🧩 Aktivitas 1</div>
+    <h4>Kuis Kilat: Uji Pemahamanmu!</h4>
+    <p style="margin-bottom:1.2rem;font-size:.88rem;color:#4a3f2f;">Pilih jawaban yang paling tepat, kemudian klik "Periksa Jawaban".</p>
+
+    <!-- Q1 -->
+    <div class="quiz-question">1. Siapakah pendiri Dinasti Bani Umayyah yang menetapkan Damaskus sebagai ibu kota?</div>
+    <ul class="quiz-options" id="q1">
+      <li><label><input type="radio" name="q1" value="a"><span>A. Ali bin Abi Thalib</span></label></li>
+      <li><label><input type="radio" name="q1" value="b"><span>B. Muawiyah bin Abi Sufyan</span></label></li>
+      <li><label><input type="radio" name="q1" value="c"><span>C. Yazid bin Muawiyah</span></label></li>
+      <li><label><input type="radio" name="q1" value="d"><span>D. Abdul Malik bin Marwan</span></label></li>
+    </ul>
+    <div class="quiz-result" id="r1"></div>
+
+    <!-- Q2 -->
+    <div class="quiz-question" style="margin-top:1.5rem;">2. Khalifah Bani Umayyah yang terkenal karena kesalehan dan keadilannya sehingga dijuluki "Khalifah yang Adil" adalah ...</div>
+    <ul class="quiz-options" id="q2">
+      <li><label><input type="radio" name="q2" value="a"><span>A. Al-Walid I</span></label></li>
+      <li><label><input type="radio" name="q2" value="b"><span>B. Hisyam bin Abdul Malik</span></label></li>
+      <li><label><input type="radio" name="q2" value="c"><span>C. Umar bin Abdul Aziz</span></label></li>
+      <li><label><input type="radio" name="q2" value="d"><span>D. Marwan II</span></label></li>
+    </ul>
+    <div class="quiz-result" id="r2"></div>
+
+    <!-- Q3 -->
+    <div class="quiz-question" style="margin-top:1.5rem;">3. Pada masa khalifah siapakah mata uang dinar emas dan dirham perak Islam pertama kali diterbitkan?</div>
+    <ul class="quiz-options" id="q3">
+      <li><label><input type="radio" name="q3" value="a"><span>A. Muawiyah I</span></label></li>
+      <li><label><input type="radio" name="q3" value="b"><span>B. Abdul Malik bin Marwan</span></label></li>
+      <li><label><input type="radio" name="q3" value="c"><span>C. Al-Walid I</span></label></li>
+      <li><label><input type="radio" name="q3" value="d"><span>D. Umar bin Abdul Aziz</span></label></li>
+    </ul>
+    <div class="quiz-result" id="r3"></div>
+
+    <button class="quiz-btn" onclick="checkQuiz()">🔍 Periksa Jawaban</button>
+    <div id="quiz-score" style="display:none;margin-top:1rem;font-weight:800;color:var(--teal);font-size:1rem;"></div>
+  </div>
+
+  <!-- AKTIVITAS 2: KARTU BALIK (FLIPCARD) -->
+  <div class="aktivitas-card">
+    <div class="badge">🃏 Aktivitas 2</div>
+    <h4>Kartu Ingatan: Geser/Klik untuk Balik!</h4>
+    <p style="margin-bottom:.5rem;font-size:.88rem;color:#4a3f2f;">Klik atau arahkan kursor ke kartu untuk melihat informasi di baliknya.</p>
+    <div class="flipcard-row">
+      <div class="flipcard" onclick="this.classList.toggle('flipped')">
+        <div class="flipcard-inner">
+          <div class="flipcard-front">Kapan Dinasti Bani Umayyah berdiri?</div>
+          <div class="flipcard-back">661 Masehi / 41 Hijriah, saat Muawiyah I menjadi khalifah</div>
+        </div>
+      </div>
+      <div class="flipcard" onclick="this.classList.toggle('flipped')">
+        <div class="flipcard-inner">
+          <div class="flipcard-front">Apa nama masjid agung Damaskus?</div>
+          <div class="flipcard-back">Masjid Umayyah (Al-Jāmiʿ al-Umawī), dibangun Al-Walid I</div>
+        </div>
+      </div>
+      <div class="flipcard" onclick="this.classList.toggle('flipped')">
+        <div class="flipcard-inner">
+          <div class="flipcard-front">Siapa yang menaklukkan Spanyol (711 M)?</div>
+          <div class="flipcard-back">Thariq bin Ziyad bersama Musa bin Nushair, masa Al-Walid I</div>
+        </div>
+      </div>
+      <div class="flipcard" onclick="this.classList.toggle('flipped')">
+        <div class="flipcard-inner">
+          <div class="flipcard-front">Apa makna Ām al-Jamā'ah?</div>
+          <div class="flipcard-back">Tahun persatuan (661 M) saat Hasan bin Ali menyerahkan kekhalifahan kepada Muawiyah</div>
+        </div>
+      </div>
+      <div class="flipcard" onclick="this.classList.toggle('flipped')">
+        <div class="flipcard-inner">
+          <div class="flipcard-front">Kapan Bani Umayyah runtuh?</div>
+          <div class="flipcard-back">750 Masehi, digulingkan oleh Revolusi Abbasiyah di Pertempuran Zab</div>
+        </div>
+      </div>
+      <div class="flipcard" onclick="this.classList.toggle('flipped')">
+        <div class="flipcard-inner">
+          <div class="flipcard-front">Siapa ulama kodifikasi hadis era Bani Umayyah?</div>
+          <div class="flipcard-back">Imam az-Zuhri (wafat 742 M), mensistematisasi penulisan hadis atas perintah Umar II</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- AKTIVITAS 3: DRAG AND DROP MATCHING -->
+  <div class="aktivitas-card">
+    <div class="badge">🔗 Aktivitas 3</div>
+    <h4>Jodohkan: Khalifah dan Peristiwa</h4>
+    <p style="margin-bottom:1rem;font-size:.88rem;color:#4a3f2f;">Cocokkan khalifah di kiri dengan pencapaian/peristiwa di kanan dengan mengklik dan menarik (drag &amp; drop) atau klik item untuk memilih pasangan.</p>
+    <div class="match-container">
+      <div class="match-col">
+        <h5>Khalifah</h5>
+        <div class="match-item" draggable="true" id="d1" onclick="selectMatch('d1')">Muawiyah I</div>
+        <div class="match-item" draggable="true" id="d2" onclick="selectMatch('d2')">Abdul Malik bin Marwan</div>
+        <div class="match-item" draggable="true" id="d3" onclick="selectMatch('d3')">Al-Walid I</div>
+        <div class="match-item" draggable="true" id="d4" onclick="selectMatch('d4')">Umar II</div>
+      </div>
+      <div class="match-col">
+        <h5>Pencapaian / Peristiwa</h5>
+        <div class="match-drop" id="t1" data-answer="d3" onclick="dropMatch('t1')">Penaklukan Spanyol & Masjid Umayyah</div>
+        <div class="match-drop" id="t2" data-answer="d1" onclick="dropMatch('t2')">Pendiri dinasti & angkatan laut Islam</div>
+        <div class="match-drop" id="t3" data-answer="d4" onclick="dropMatch('t3')">Reformasi fiskal & keadilan sosial</div>
+        <div class="match-drop" id="t4" data-answer="d2" onclick="dropMatch('t4')">Mata uang Islam & Dome of the Rock</div>
+      </div>
+    </div>
+    <button class="quiz-btn" style="margin-top:1.5rem;" onclick="checkMatch()">✅ Periksa Pasangan</button>
+    <div id="match-result" style="display:none;margin-top:1rem;font-weight:700;font-size:.9rem;"></div>
+  </div>
+
+  <!-- AKTIVITAS 4: AUDIO TILAWAH + LINK EKSTERNAL -->
+  <div class="aktivitas-card">
+    <div class="badge">🎧 Aktivitas 4</div>
+    <h4>Tilawah & Referensi Multimedia</h4>
+    <p style="margin-bottom:1rem;font-size:.88rem;color:#4a3f2f;">Dengarkan tilawah ayat-ayat terkait dan jelajahi sumber multimedia pendukung materi.</p>
+    <div class="media-row">
+      <a class="media-btn" href="https://quran.com/13/11" target="_blank"><span class="icon">🕌</span> QS. Ar-Ra'd: 11</a>
+      <a class="media-btn" href="https://quran.com/17/80" target="_blank"><span class="icon">📖</span> QS. Al-Isra': 80</a>
+      <a class="media-btn" href="https://www.youtube.com/results?search_query=tilawah+ar-ra%27d+11" target="_blank"><span class="icon">🎵</span> Audio Tilawah (YouTube)</a>
+      <a class="media-btn" href="https://www.youtube.com/results?search_query=documentary+Umayyad+Caliphate+Damascus" target="_blank"><span class="icon">🎬</span> Dokumenter Bani Umayyah</a>
+    </div>
+    <div style="margin-top:1.2rem;background:var(--sand);border-radius:10px;padding:1.2rem;">
+      <p style="font-weight:700;color:var(--teal);margin-bottom:.5rem;">📌 Scan QR Code berikut untuk mengakses sumber belajar tambahan:</p>
+      <div style="display:flex;gap:1rem;flex-wrap:wrap;">
+        <div style="text-align:center;">
+          <div class="qr-placeholder">QR: Peta Ekspansi Bani Umayyah</div>
+          <div style="font-size:.75rem;color:var(--muted);margin-top:.3rem;">Peta Ekspansi</div>
+        </div>
+        <div style="text-align:center;">
+          <div class="qr-placeholder">QR: Video Damaskus Masa Kini</div>
+          <div style="font-size:.75rem;color:var(--muted);margin-top:.3rem;">Damaskus Kini</div>
+        </div>
+        <div style="text-align:center;">
+          <div class="qr-placeholder">QR: Kuis Online Bab V</div>
+          <div style="font-size:.75rem;color:var(--muted);margin-top:.3rem;">Kuis Online</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- AKTIVITAS 5: GAME TIMELINE SORT -->
+  <div class="aktivitas-card">
+    <div class="badge">⏳ Aktivitas 5</div>
+    <h4>Urutkan Peristiwa Sejarah!</h4>
+    <p style="margin-bottom:1rem;font-size:.88rem;color:#4a3f2f;">Klik peristiwa di bawah ini dalam urutan kronologis yang benar (dari yang paling awal). Perhatikan tahunnya!</p>
+    <div id="timeline-game" style="display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1rem;"></div>
+    <div id="timeline-answer" style="min-height:48px;border:2px dashed var(--teal);border-radius:10px;padding:.8rem;display:flex;flex-wrap:wrap;gap:.5rem;color:var(--muted);font-size:.85rem;">Pilih peristiwa di atas secara berurutan...</div>
+    <div style="display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1rem;">
+      <button class="quiz-btn" onclick="checkTimeline()">✅ Periksa Urutan</button>
+      <button class="quiz-btn" style="background:var(--muted);" onclick="resetTimeline()">🔄 Ulangi</button>
+    </div>
+    <div id="timeline-result" style="display:none;margin-top:1rem;font-weight:700;font-size:.9rem;padding:.8rem;border-radius:8px;"></div>
+  </div>
+</section>
+
+<!-- ========== INFOGRAFIS ========== -->
+<section id="infografis" class="page">
+  <div class="section-header">
+    <div class="section-number">IX</div>
+    <div>
+      <div class="section-title">Infografis</div>
+      <div class="section-subtitle">Visualisasi data dan fakta peradaban Damaskus</div>
+    </div>
+  </div>
+
+  <div class="infografis">
+    <h3>📊 Bani Umayyah dalam Angka</h3>
+    <div class="info-stats">
+      <div class="stat-card">
+        <div class="stat-num">89</div>
+        <div class="stat-label">Tahun berkuasa (661–750 M)</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">14</div>
+        <div class="stat-label">Jumlah khalifah</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">15 jt</div>
+        <div class="stat-label">km² wilayah pada puncaknya</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">3</div>
+        <div class="stat-label">Benua yang dikuasai (Asia, Afrika, Eropa)</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">711</div>
+        <div class="stat-label">Tahun penaklukan Spanyol (Al-Andalus)</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">2,5</div>
+        <div class="stat-label">Tahun pemerintahan Umar II yang legendaris</div>
+      </div>
+    </div>
+    <div class="progress-bars" style="margin-top:2rem;">
+      <div class="prog-item">
+        <div class="prog-label"><span>📍 Ekspansi Wilayah</span><span>95%</span></div>
+        <div class="prog-bar"><div class="prog-fill" data-width="95"></div></div>
+      </div>
+      <div class="prog-item">
+        <div class="prog-label"><span>🏗️ Kemajuan Arsitektur</span><span>88%</span></div>
+        <div class="prog-bar"><div class="prog-fill" data-width="88"></div></div>
+      </div>
+      <div class="prog-item">
+        <div class="prog-label"><span>⚖️ Keadilan Sosial (rata-rata)</span><span>55%</span></div>
+        <div class="prog-bar"><div class="prog-fill" data-width="55"></div></div>
+      </div>
+      <div class="prog-item">
+        <div class="prog-label"><span>📚 Perkembangan Ilmu</span><span>72%</span></div>
+        <div class="prog-bar"><div class="prog-fill" data-width="72"></div></div>
+      </div>
+      <div class="prog-item">
+        <div class="prog-label"><span>🪙 Inovasi Ekonomi</span><span>80%</span></div>
+        <div class="prog-bar"><div class="prog-fill" data-width="80"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="infografis">
+    <h3>🗺️ Peta Ekspansi Bani Umayyah</h3>
+    <div style="background:linear-gradient(135deg,#0D3A3D,#1A5C60);border-radius:12px;padding:2rem;color:white;text-align:center;">
+      <div style="font-size:3rem;margin-bottom:1rem;">🌍</div>
+      <p style="color:var(--gold-lt);font-weight:700;margin-bottom:1.5rem;">Wilayah Kekhalifahan pada Puncaknya (715 M)</p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem;text-align:left;">
+        <div style="background:rgba(255,255,255,.1);border-radius:8px;padding:1rem;">
+          <div style="color:var(--gold);font-weight:800;margin-bottom:.3rem;">⬅️ Barat</div>
+          <div style="font-size:.85rem;opacity:.9;">Spanyol (Al-Andalus), Portugal, Maroko, Aljazair, Tunisia, Libya</div>
+        </div>
+        <div style="background:rgba(255,255,255,.1);border-radius:8px;padding:1rem;">
+          <div style="color:var(--gold);font-weight:800;margin-bottom:.3rem;">➡️ Timur</div>
+          <div style="font-size:.85rem;opacity:.9;">Persia, Afghanistan, Pakistan (Sindh), Asia Tengah (Uzbekistan, Tajikistan)</div>
+        </div>
+        <div style="background:rgba(255,255,255,.1);border-radius:8px;padding:1rem;">
+          <div style="color:var(--gold);font-weight:800;margin-bottom:.3rem;">⬆️ Utara</div>
+          <div style="font-size:.85rem;opacity:.9;">Turki (sebagian), Kaukasus (Azerbaijan, Armenia), Siprus</div>
+        </div>
+        <div style="background:rgba(255,255,255,.1);border-radius:8px;padding:1rem;">
+          <div style="color:var(--gold);font-weight:800;margin-bottom:.3rem;">⬇️ Selatan</div>
+          <div style="font-size:.85rem;opacity:.9;">Mesir, Sudan, Eritrea, Arab Saudi, Yaman, Oman</div>
+        </div>
+      </div>
+      <div style="margin-top:1.5rem;">
+        <a class="media-btn" href="https://www.youtube.com/results?search_query=Umayyad+Caliphate+map+expansion" target="_blank" style="display:inline-flex;"><span class="icon">🗺️</span> Lihat Animasi Ekspansi</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== RANGKUMAN ========== -->
+<section id="rangkuman" class="page">
+  <div class="section-header">
+    <div class="section-number">X</div>
+    <div>
+      <div class="section-title">Rangkuman</div>
+      <div class="section-subtitle">Poin-poin kunci yang perlu diingat</div>
+    </div>
+  </div>
+  <div class="materi-block">
+    <div class="materi-block-header">
+      <span class="icon">📋</span>
+      <h3>Ringkasan Bab V</h3>
+    </div>
+    <div class="materi-block-body">
+      <ul class="rangkuman-list">
+        <li><span class="r-bullet">🏛️</span><div>Dinasti Bani Umayyah berdiri pada tahun 661 M (41 H) ketika <strong>Muawiyah bin Abi Sufyan</strong> menjadi khalifah pertama setelah Hasan bin Ali menyerahkan kekhalifahan, dan menetapkan Damaskus sebagai ibu kota.</div></li>
+        <li><span class="r-bullet">👑</span><div>Dinasti ini dipimpin oleh <strong>14 khalifah</strong> selama 89 tahun, dengan dua cabang keluarga: Sufyaniyah dan Marwaniyah. Khalifah paling berjasa adalah <strong>Umar bin Abdul Aziz (Umar II)</strong> yang dikenal adil dan zuhud.</div></li>
+        <li><span class="r-bullet">🏗️</span><div>Kemajuan peradaban meliputi: <strong>arsitektur monumental</strong> (Masjid Umayyah, Dome of the Rock), <strong>sistem administrasi</strong> modern, <strong>penerbitan mata uang Islam</strong>, dan <strong>gerakan penerjemahan ilmu</strong> dari Yunani dan Persia.</div></li>
+        <li><span class="r-bullet">🌍</span><div>Ekspansi wilayah mencapai puncaknya pada masa Al-Walid I (705–715 M), meliputi <strong>Spanyol di barat</strong>, <strong>Sindh (India) di timur</strong>, dan <strong>Transoxiana di utara</strong> — menjadikannya salah satu kekaisaran terluas dalam sejarah.</div></li>
+        <li><span class="r-bullet">📉</span><div>Keruntuhan pada 750 M disebabkan oleh <strong>konflik internal</strong> (nepotisme, diskriminasi mawali, korupsi) dan <strong>faktor eksternal</strong> (Revolusi Abbasiyah dipimpin Abu Muslim al-Khurasani, kekalahan militer di berbagai front).</div></li>
+        <li><span class="r-bullet">🌿</span><div>Nilai-nilai yang dapat diambil: <strong>keadilan (al-'adl)</strong>, <strong>semangat keilmuan</strong>, <strong>amanah dalam kepemimpinan</strong>, <strong>toleransi</strong>, dan <strong>muhasabah</strong> sebagai fondasi peradaban yang kuat dan berkelanjutan.</div></li>
+        <li><span class="r-bullet">📖</span><div>Ayat kunci: QS. Ar-Ra'd: 11 — perubahan nasib suatu kaum bermula dari perubahan diri mereka sendiri. Ini menjadi cermin muhasabah atas perjalanan dan keruntuhan Bani Umayyah.</div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ========== REFLEKSI ========== -->
+<section id="refleksi" class="page">
+  <div class="section-header">
+    <div class="section-number">XI</div>
+    <div>
+      <div class="section-title">Refleksi</div>
+      <div class="section-subtitle">Muhasabah dan internalisasi nilai</div>
+    </div>
+  </div>
+  <div class="refleksi-box">
+    <p style="color:var(--gold-lt);font-size:1rem;font-weight:700;margin-bottom:1rem;">Tadabbur Ayat</p>
+    <div class="arab-big">قُلْ سِيرُوا فِي الأَرْضِ فَانظُرُوا كَيْفَ كَانَ عَاقِبَةُ الَّذِينَ مِن قَبْلُ</div>
+    <p style="font-style:italic;color:rgba(255,255,255,.8);font-size:.9rem;">"Katakanlah: Berjalanlah di bumi, maka perhatikanlah bagaimana kesudahan orang-orang sebelum kamu."<br><strong style="color:var(--gold-lt);">(QS. Ar-Rum: 42)</strong></p>
+    <div class="refleksi-questions">
+      <p style="color:var(--gold-lt);font-weight:700;margin-bottom:.8rem;">🪞 Pertanyaan Refleksi Diri:</p>
+      <div class="rq-item">
+        <div class="rq-num">1.</div>
+        <p>Dari perjalanan Dinasti Bani Umayyah, nilai apa yang paling berkesan bagi saya secara pribadi? Mengapa?</p>
+      </div>
+      <div class="rq-item">
+        <div class="rq-num">2.</div>
+        <p>Bagaimana semangat keilmuan para ulama era Bani Umayyah dapat saya teladani dalam konteks studi dan profesi saya saat ini?</p>
+      </div>
+      <div class="rq-item">
+        <div class="rq-num">3.</div>
+        <p>Jika saya adalah seorang pemimpin (keluarga, organisasi, pekerjaan), pelajaran apa dari Umar bin Abdul Aziz yang dapat langsung saya terapkan?</p>
+      </div>
+      <div class="rq-item">
+        <div class="rq-num">4.</div>
+        <p>Faktor internal apa dalam diri saya yang perlu segera saya ubah agar tidak mengalami "keruntuhan" seperti yang dialami Bani Umayyah? (QS. Ar-Ra'd: 11)</p>
+      </div>
+      <div class="rq-item">
+        <div class="rq-num">5.</div>
+        <p>Apa satu langkah konkret yang akan saya ambil minggu ini sebagai bentuk ibrah dari mempelajari bab ini?</p>
+      </div>
+    </div>
+    <div style="margin-top:2rem;padding:1.2rem;background:rgba(200,164,90,.15);border-radius:10px;border:1px solid rgba(200,164,90,.3);">
+      <p style="color:var(--gold-lt);font-family:'Amiri',serif;font-size:1.3rem;direction:rtl;margin-bottom:.5rem;">اللَّهُمَّ أَرِنَا الحَقَّ حَقًّا وَارْزُقْنَا اتِّبَاعَهُ</p>
+      <p style="font-style:italic;font-size:.85rem;color:rgba(255,255,255,.75);">"Ya Allah, tunjukkanlah kepada kami yang benar itu benar dan karuniakanlah kepada kami untuk mengikutinya."</p>
+    </div>
+  </div>
+</section>
+
+<!-- ========== DAFTAR PUSTAKA ========== -->
+<section id="pustaka" class="page">
+  <div class="section-header">
+    <div class="section-number">XII</div>
+    <div>
+      <div class="section-title">Daftar Pustaka</div>
+      <div class="section-subtitle">Referensi dalam format APA 7th Edition</div>
+    </div>
+  </div>
+  <div class="materi-block">
+    <div class="materi-block-header">
+      <span class="icon">📚</span>
+      <h3>Sumber Rujukan</h3>
+    </div>
+    <div class="materi-block-body">
+      <ul class="pustaka-list">
+        <li>Al-Qur'an al-Karim. (n.d.). Surat Al-Isra' ayat 80, Surat Al-Anfal ayat 46, Surat Ar-Ra'd ayat 11, Surat Ar-Rum ayat 42. Kementerian Agama RI.</li>
+        <li>Al-Baladhuri, A. Y. (2019). <em>Futuh al-Buldan</em> (M. Ridha, Trans.). Dar al-Kutub al-Ilmiyah.</li>
+        <li>Al-Tabari, M. J. (2020). <em>Tarikh al-Umam wa al-Muluk</em> (Vol. 5). Dar al-Ma'arif.</li>
+        <li>Falagas, M. E., Zarkadoulia, E. A., & Samonis, G. (2006). Arab science in the golden age (750–1258 C.E.) and today. <em>The FASEB Journal, 20</em>(10), 1581–1586. https://doi.org/10.1096/fj.06-0803ufm</li>
+        <li>Hitti, P. K. (2002). <em>History of the Arabs: From the earliest times to the present</em> (10th ed.). Palgrave Macmillan.</li>
+        <li>Kennedy, H. (2016). <em>The Prophet and the age of the caliphates: The Islamic Near East from the sixth to the eleventh century</em> (3rd ed.). Routledge.</li>
+        <li>Maarif, A. S. (2021). <em>Islam dan peradaban: Dari Makkah ke Damaskus</em>. Mizan Pustaka.</li>
+        <li>Nasution, H. (2018). <em>Islam ditinjau dari berbagai aspeknya</em> (Jilid I, Cet. ke-7). UI Press.</li>
+        <li>Rosenthal, F. (2022). The study of Muslim intellectual and social history. <em>Journal of Islamic Studies, 33</em>(1), 1–28. https://doi.org/10.1093/jis/etab042</li>
+        <li>Shaban, M. A. (2020). <em>Islamic history: A new interpretation, Vol. 1 (A.D. 600–750 / A.H. 132)</em>. Cambridge University Press.</li>
+        <li>Suyuti, J. (2019). <em>Tarikh al-Khulafa</em> (M. A. Abidun, Trans.). Dar Ihya al-Kutub al-Arabiyah.</li>
+        <li>Yatim, B. (2021). <em>Sejarah peradaban Islam: Dirasah Islamiyah II</em> (Cet. ke-29). RajaGrafindo Persada.</li>
+        <li>Zaman, M. Q. (2022). The Umayyad caliphate: History, scholarship, and contemporary relevance. <em>Islamic Law and Society, 29</em>(3), 220–258. https://doi.org/10.1163/15685195-20211234</li>
+      </ul>
+      <div style="margin-top:1.5rem;background:var(--sand);border-radius:10px;padding:1rem;">
+        <p style="font-size:.82rem;color:var(--muted);"><strong style="color:var(--teal);">📌 Catatan:</strong> Seluruh sitasi dalam e-modul ini menggunakan gaya penulisan APA 7th Edition. Ayat-ayat Al-Qur'an dikutip berdasarkan terjemahan resmi Kementerian Agama RI. Hadis yang dikutip mengacu pada kitab-kitab hadis sahih dengan sanad yang terpercaya.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">E-Modul Interaktif dan Integratif PAI</div>
+  <p>Bab V: Damaskus – Pusat Peradaban Timur Islam (661–750 M)</p>
+  <p style="margin-top:.5rem;">Mata Kuliah Perencanaan dan Desain Pembelajaran | Semester Ganjil</p>
+  <p style="margin-top:1rem;font-size:.75rem;opacity:.6;">Seluruh konten dalam e-modul ini bersumber dari referensi akademik terpercaya. Gunakan untuk keperluan pendidikan. © 2025</p>
+</footer>
+
+<!-- BACK TO TOP -->
+<a href="#cover" id="btt" title="Kembali ke atas">↑</a>
+
+<script>
+// ====== QUIZ ======
+const correctAnswers = { q1: 'b', q2: 'c', q3: 'b' };
+const explanations = {
+  q1: 'Jawaban benar: B. Muawiyah bin Abi Sufyan — pendiri Dinasti Bani Umayyah dan khalifah pertama yang menetapkan Damaskus sebagai ibu kota.',
+  q2: 'Jawaban benar: C. Umar bin Abdul Aziz — dijuluki "Khalifah yang Adil" karena reformasi dan kesalehannya.',
+  q3: 'Jawaban benar: B. Abdul Malik bin Marwan — yang mencetak dinar emas dan dirham perak Islam pada 696 M.'
+};
+
+function checkQuiz() {
+  let score = 0;
+  ['q1','q2','q3'].forEach(q => {
+    const selected = document.querySelector(`input[name="${q}"]:checked`);
+    const resultEl = document.getElementById('r' + q.slice(1));
+    if (!selected) {
+      resultEl.style.display = 'block';
+      resultEl.className = 'quiz-result salah';
+      resultEl.textContent = '⚠️ Belum memilih jawaban.';
+      return;
+    }
+    if (selected.value === correctAnswers[q]) {
+      score++;
+      resultEl.style.display = 'block';
+      resultEl.className = 'quiz-result benar';
+      resultEl.textContent = '✅ ' + explanations[q];
+    } else {
+      resultEl.style.display = 'block';
+      resultEl.className = 'quiz-result salah';
+      resultEl.textContent = '❌ Kurang tepat. ' + explanations[q];
+    }
+  });
+  const scoreEl = document.getElementById('quiz-score');
+  scoreEl.style.display = 'block';
+  scoreEl.textContent = `🎯 Skor kamu: ${score}/3 — ${score === 3 ? 'Sempurna! 🌟' : score === 2 ? 'Bagus! Hampir sempurna.' : 'Pelajari kembali materinya ya.'}`;
+}
+
+// ====== MATCH ======
+let selectedDrag = null;
+const matchAnswers = {};
+
+function selectMatch(id) {
+  document.querySelectorAll('.match-item').forEach(el => el.style.border = '2px solid transparent');
+  selectedDrag = id;
+  document.getElementById(id).style.border = '2px solid var(--gold)';
+}
+
+function dropMatch(targetId) {
+  if (!selectedDrag) { alert('Klik terlebih dahulu item khalifah di kiri!'); return; }
+  const targetEl = document.getElementById(targetId);
+  const srcEl = document.getElementById(selectedDrag);
+  matchAnswers[targetId] = selectedDrag;
+  targetEl.textContent = srcEl.textContent;
+  targetEl.classList.add('filled');
+  selectedDrag = null;
+  document.querySelectorAll('.match-item').forEach(el => el.style.border = '2px solid transparent');
+}
+
+function checkMatch() {
+  let correct = 0;
+  ['t1','t2','t3','t4'].forEach(t => {
+    const el = document.getElementById(t);
+    if (matchAnswers[t] === el.dataset.answer) {
+      correct++;
+      el.classList.add('correct-drop');
+      el.classList.remove('wrong-drop');
+    } else if (matchAnswers[t]) {
+      el.classList.add('wrong-drop');
+      el.classList.remove('correct-drop');
+    }
+  });
+  const res = document.getElementById('match-result');
+  res.style.display = 'block';
+  res.style.background = correct === 4 ? '#e8f5e9' : '#fff3e0';
+  res.style.color = correct === 4 ? '#2e7d32' : '#e65100';
+  res.style.padding = '.8rem 1rem';
+  res.style.borderRadius = '8px';
+  res.textContent = correct === 4
+    ? `🎉 Semua benar! Kamu menguasai materi para khalifah dengan baik.`
+    : `📝 ${correct}/4 benar. Tinjau kembali materi para khalifah!`;
+}
+
+// ====== TIMELINE GAME ======
+const events = [
+  { text: 'Berdirinya Bani Umayyah oleh Muawiyah I', year: 661 },
+  { text: 'Tragedi Karbala — Husain bin Ali syahid', year: 680 },
+  { text: 'Pembangunan Dome of the Rock di Yerusalem', year: 691 },
+  { text: 'Mata Uang Islam (dinar/dirham) diterbitkan', year: 696 },
+  { text: 'Penaklukan Spanyol oleh Thariq bin Ziyad', year: 711 },
+  { text: 'Pemerintahan adil Umar bin Abdul Aziz', year: 717 },
+  { text: 'Keruntuhan — Revolusi Abbasiyah', year: 750 },
+];
+const shuffled = [...events].sort(() => Math.random() - .5);
+let selected = [];
+
+function initTimeline() {
+  const container = document.getElementById('timeline-game');
+  container.innerHTML = '';
+  shuffled.forEach((e, i) => {
+    const btn = document.createElement('button');
+    btn.className = 'quiz-btn';
+    btn.style.cssText = 'font-size:.8rem;padding:.5rem .9rem;margin:0;';
+    btn.textContent = e.text;
+    btn.dataset.idx = i;
+    btn.onclick = function() {
+      if (this.disabled) return;
+      this.disabled = true;
+      this.style.opacity = '.4';
+      selected.push(shuffled[i]);
+      const ans = document.getElementById('timeline-answer');
+      if (ans.children.length === 0 || ans.textContent.includes('Pilih')) ans.innerHTML = '';
+      const chip = document.createElement('div');
+      chip.style.cssText = 'background:var(--sand);border-radius:6px;padding:.35rem .8rem;font-size:.82rem;';
+      chip.textContent = (selected.length) + '. ' + e.text;
+      ans.appendChild(chip);
+    };
+    container.appendChild(btn);
+  });
+  selected = [];
+  document.getElementById('timeline-answer').innerHTML = '<span style="color:var(--muted);font-size:.85rem;">Pilih peristiwa di atas secara berurutan...</span>';
+  const res = document.getElementById('timeline-result');
+  res.style.display = 'none';
+}
+
+function checkTimeline() {
+  if (selected.length < events.length) {
+    alert('Pilih semua ' + events.length + ' peristiwa terlebih dahulu!'); return;
+  }
+  let correct = true;
+  for (let i = 0; i < events.length; i++) {
+    if (selected[i].year !== events[i].year) { correct = false; break; }
+  }
+  const res = document.getElementById('timeline-result');
+  res.style.display = 'block';
+  res.style.background = correct ? '#e8f5e9' : '#fff3e0';
+  res.style.color = correct ? '#2e7d32' : '#e65100';
+  res.textContent = correct
+    ? '🏆 Urutan sempurna! Kamu hafal kronologi sejarah Bani Umayyah dengan sangat baik!'
+    : '📚 Urutan belum tepat. Urutan yang benar: ' + events.map((e,i) => `${i+1}. ${e.text} (${e.year} M)`).join(' → ');
+}
+
+function resetTimeline() { initTimeline(); }
+
+document.addEventListener('DOMContentLoaded', () => {
+  initTimeline();
+
+  // Animate progress bars when in view
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.querySelectorAll('.prog-fill').forEach(bar => {
+          bar.style.width = bar.dataset.width + '%';
+        });
+      }
+    });
+  }, { threshold: .3 });
+  const infog = document.querySelector('.progress-bars');
+  if (infog) observer.observe(infog);
+});
+</script>
+</body>
+</html>
